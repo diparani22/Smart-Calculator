@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Digital Calculator</title>
+    <!-- Google Fonts for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="calculator-container">
+        <div class="calculator-header">
+            <span>Standard</span>
+            <i class="fa-solid fa-clock-rotate-left" id="history-btn" title="History"></i>
+        </div>
+
+        <div class="display-screen">
+            <div class="expression" id="expression"></div>
+            <div class="result" id="result">0</div>
+        </div>
+
+        <div class="keypad">
+            <button class="btn action-btn text-red" data-action="all-clear">AC</button>
+            <button class="btn action-btn text-green" data-action="delete"><i
+                    class="fa-solid fa-delete-left"></i></button>
+            <button class="btn operator-btn" data-operator="%">%</button>
+            <button class="btn operator-btn" data-operator="/">÷</button>
+
+            <button class="btn number-btn" data-number="7">7</button>
+            <button class="btn number-btn" data-number="8">8</button>
+            <button class="btn number-btn" data-number="9">9</button>
+            <button class="btn operator-btn" data-operator="*">×</button>
+
+            <button class="btn number-btn" data-number="4">4</button>
+            <button class="btn number-btn" data-number="5">5</button>
+            <button class="btn number-btn" data-number="6">6</button>
+            <button class="btn operator-btn" data-operator="-">−</button>
+
+            <button class="btn number-btn" data-number="1">1</button>
+            <button class="btn number-btn" data-number="2">2</button>
+            <button class="btn number-btn" data-number="3">3</button>
+            <button class="btn operator-btn" data-operator="+">+</button>
+
+            <button class="btn action-btn" data-action="negate">+/-</button>
+            <button class="btn number-btn" data-number="0">0</button>
+            <button class="btn number-btn" data-number=".">.</button>
+            <button class="btn equal-btn" data-action="calculate">=</button>
+        </div>
+    </div>
+
+    <div class="history-panel" id="history-panel">
+        <div class="history-header">
+            <h3>History</h3>
+            <span id="close-history"><i class="fa-solid fa-xmark"></i></span>
+        </div>
+        <div class="history-list" id="history-list">
+            <!-- History items will appear here -->
+            <p class="empty-msg">No history yet</p>
+        </div>
+        <button class="clear-history-btn" id="clear-history">Clear History</button>
+    </div>
+
+    <div class="footer">
+        <p>All reserved by <span class="owner-name">Dipa Rani</span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
