@@ -1,5 +1,6 @@
 
-[ Live url](https://app.netlify.com/projects/smartcalculatordipa/overview)
+# Show Live Url
+[ Live url](https://smartcalculatordipa.netlify.app/)
 # Smart Digital Calculator
 
 A visually stunning, **3D Glassmorphism Calculator** with a **Retro TV Display** built with HTML, CSS, and JavaScript.
